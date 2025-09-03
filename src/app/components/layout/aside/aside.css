@@ -1,0 +1,6 @@
+:host {
+  display: block;
+  background-color: #2d3748; /* gris oscuro */
+  height: 100%;
+  padding: 1rem;
+}

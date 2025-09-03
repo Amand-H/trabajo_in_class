@@ -90,7 +90,7 @@ export class Aside implements OnInit {
         ]
       },
       {
-        label: 'Delivery',
+        label: 'Entregas',
         icon: 'pi pi-send',
         items: [
           {

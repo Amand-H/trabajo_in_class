@@ -1,1 +1,26 @@
-<p>show-ingredient works!</p>
+<div class="card">
+    <p-button 
+    type="p-button" 
+    class="p-button-outlined" 
+    label="refrescar"
+    icon="pi pi-refresh"
+    [routerLink] ="['/ingredient/create']" p-button />
+    <p-table [value]="ingredients" stripedRows [tableStyle]="{'min-width': '50rem'}">
+        <ng-template #header>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Status</th>
+            </tr>
+        </ng-template>
+        <ng-template #body let-ingredient>
+            <tr>
+                <td>{{ingredient.id}}</td>
+                <td>{{ingredient.name}}</td>
+                <td>{{ingredient.description}}</td>
+                <td>{{ingredient.status}}</td>
+            </tr>
+        </ng-template>
+    </p-table>
+</div>
